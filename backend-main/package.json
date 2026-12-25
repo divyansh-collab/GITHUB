@@ -1,0 +1,38 @@
+{
+  "name": "gitforge-backend",
+  "version": "1.0.0",
+  "description": "REST API and custom Git-like CLI for GitForge, a full-stack repository and issue tracking platform",
+  "main": "index.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node index.js start",
+    "dev": "node --watch index.js start",
+    "cli": "node index.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "mongoose",
+    "git-cli",
+    "aws-s3",
+    "jwt",
+    "socket.io"
+  ],
+  "author": "Divyansh Mishra",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1197.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.24.15",
+    "socket.io": "^4.8.4",
+    "uuid": "^10.0.0",
+    "yargs": "^17.7.3"
+  }
+}
